@@ -3,9 +3,9 @@
    - 최소한의 기능 먼저 개발 후 점진적 개선을 목표로
  * 클린한 설계를 고려하되 오버엔지니어링은 피한다
    - clean architecture 를 지향
- * 가능한 실험적인 기능을 적용해 본다
-   - tailwndcss, recoil, nestjs...
-   - 제대로 해본게 없으니 다 실험적이긴 함;
+ * 안정성은 고려하지 않고 라이브러리, 기술 등을 적용한다
+   - tailwndcss, recoil, nestjs, github actions...
+   - 제대로 숙련될 만큼 해본건 없으니 다 실험적이긴 함;
 
 ## 개발 기록
 ### jest 적용
